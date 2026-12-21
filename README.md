@@ -1,2 +1,2 @@
 # ri-follow
-Tiny node app on branch develop.
+Rewritten upstream: README v2b (history rewritten).
